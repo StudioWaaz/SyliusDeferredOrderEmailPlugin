@@ -29,7 +29,7 @@ final class WaazSyliusDeferredOrderEmailExtension extends Extension implements P
                 'callbacks' => [
                     'after' => [
                         'waaz_deferred_order_payment_confirmation_email' => [
-                            'to' => ['paid'],
+                            'on' => ['pay'],
                             'do' => ['@sylius.mailer.order_email_manager.shop', 'sendConfirmationEmail'],
                             'args' => ['object'],
                         ],
