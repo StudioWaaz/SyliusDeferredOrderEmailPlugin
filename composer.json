@@ -1,0 +1,21 @@
+{
+    "name": "waaz/sylius-deferred-order-email-plugin",
+    "type": "sylius-plugin",
+    "description": "Sylius plugin to defer order confirmation email until payment is completed.",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Studio Waaz",
+            "email": "developpement@studiowaaz.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "sylius/sylius": "^1.12 || ^1.13 || ^1.14"
+    },
+    "autoload": {
+        "psr-4": {
+            "Waaz\\SyliusDeferredOrderEmailPlugin\\": "src/"
+        }
+    }
+}
