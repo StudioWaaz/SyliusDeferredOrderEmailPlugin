@@ -6,7 +6,7 @@ This Sylius plugin defers sending the order confirmation email until the order i
 
 - Removes the default Sylius listener (`sylius.listener.order_complete`) that sends the email right after completing checkout.
 - Triggers the order confirmation email on the `to: ["paid"]` transition of the `sylius_order_payment` state machine.
-- Compatible with Sylius 1.12+ (uses the modern `@sylius.mailer.order_email_manager.shop` service).
+- Compatible with Sylius 2.x.
 
 ## Installation
 

@@ -1,2 +1,4 @@
 services:
-    # Reserved for future services or event listeners
+    Waaz\SyliusDeferredOrderEmailPlugin\EventListener\SendOrderConfirmationEmailListener:
+        autowire: true
+        autoconfigure: true
