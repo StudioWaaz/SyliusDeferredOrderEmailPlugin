@@ -15,6 +15,10 @@ final class RemoveOrderCompleteListenerPass implements CompilerPassInterface
             $container->removeDefinition('sylius.listener.order_complete');
         }
 
+        if ($container->hasDefinition('sylius_shop.listener.order_complete')) {
+            $container->removeDefinition('sylius_shop.listener.order_complete');
+        }
+
         if ($container->hasAlias('sylius_shop.listener.order_complete')) {
             $container->removeAlias('sylius_shop.listener.order_complete');
         }
